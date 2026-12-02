@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DOXA Research — Products &amp; Downloads</title>
-  <meta name="description" content="Official software releases from DOXA Research LBG. Download verified Windows and macOS installers for NoteBook." />
+  <title>DOXA Research — NoteBook Downloads</title>
+  <meta name="description" content="Download NoteBook installers for Windows and macOS." />
   <link rel="icon" type="image/svg+xml" href="./assets/notebook-icon.svg" />
   <link rel="icon" type="image/png" href="./assets/notebook-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -21,25 +21,14 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#notebook">NoteBook</a>
-        <a href="#install-guide">Install Guide</a>
-        <a href="#catalog">Products</a>
+        <a href="#install-guide">Install</a>
         <a class="nav-pill" href="https://notebook.doxaresearch.org" target="_blank" rel="noopener noreferrer">Faculty Portal</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container">
-        <p class="eyebrow">Official Software Distribution</p>
-        <h1>Verified tools built for teaching, assessment, and engineering.</h1>
-        <p class="hero-copy">
-          Direct, checksum-verified installers for every platform—hosted globally with zero third-party mirrors.
-        </p>
-      </div>
-    </section>
-
-    <section id="notebook" class="flagship">
+    <section id="notebook" class="flagship" style="padding-top: 40px;">
       <div class="container">
         <article class="product-shell">
           <div class="product-header">
@@ -49,22 +38,22 @@
                 <div class="title-row">
                   <h2>NoteBook</h2>
                   <span class="badge" id="release-version">v1.1.1</span>
-                  <span class="badge badge-muted" id="release-date">Latest Release</span>
+                  <span class="badge badge-muted" id="release-date">Latest</span>
                 </div>
                 <p class="product-tagline">
-                  Offline-resilient desktop assessment environment for mixed-format exams (MCQ, essay, file upload, and multi-language coding).
+                  Desktop exam client for Windows and macOS.
                 </p>
               </div>
             </div>
             <div class="portal-actions">
-              <a class="text-link" href="https://github.com/e-c-centric/doxa-products/releases" target="_blank" rel="noopener noreferrer">All Releases</a>
+              <a class="text-link" href="https://github.com/e-c-centric/doxa-products/releases" target="_blank" rel="noopener noreferrer">Releases</a>
               <a class="text-link" href="https://github.com/e-c-centric/doxa-products/releases/latest/download/SHA256SUMS.txt" id="checksum-file-link" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>
             </div>
           </div>
 
           <div class="os-callout" id="os-callout">
             <span class="dot" aria-hidden="true"></span>
-            <span id="os-detected-label">Choose your operating system below to download NoteBook.</span>
+            <span id="os-detected-label">Select your platform.</span>
           </div>
 
           <div class="download-grid">
@@ -74,18 +63,15 @@
                   <p class="dl-platform">Windows</p>
                   <h3>Windows 10 / 11 (64-bit)</h3>
                 </div>
-                <span class="rec-tag" id="rec-windows" hidden>Recommended for your device</span>
+                <span class="rec-tag" id="rec-windows" hidden>Recommended</span>
               </div>
-              <p class="dl-desc">
-                NSIS installer including the NoteBook desktop app, Windows Security Agent service, C++ sandbox runner, and bundled Python, Node.js, Java 21, and C/C++ compilers.
-              </p>
               <dl class="dl-meta">
                 <div><dt>Package</dt><dd class="mono" id="win-filename">NoteBook-1.1.1-win-x64.exe</dd></div>
-                <div><dt>Size</dt><dd id="win-size">417.9 MB</dd></div>
+                <div><dt>Size</dt><dd id="win-size">416.4 MB</dd></div>
                 <div><dt>SHA-256</dt><dd class="mono hash-cell" id="win-sha256" title="Check SHA256SUMS.txt">Fetching checksum…</dd></div>
               </dl>
               <a class="btn btn-primary" id="btn-dl-windows" href="https://github.com/e-c-centric/doxa-products/releases/latest/download/NoteBook-1.1.1-win-x64.exe">
-                Download for Windows (.exe)
+                Download for Windows
               </a>
             </div>
 
@@ -93,28 +79,19 @@
               <div class="dl-card-top">
                 <div>
                   <p class="dl-platform">macOS</p>
-                  <h3>macOS Universal (Apple Silicon &amp; Intel)</h3>
+                  <h3>Apple Silicon &amp; Intel</h3>
                 </div>
-                <span class="rec-tag" id="rec-macos" hidden>Recommended for your device</span>
+                <span class="rec-tag" id="rec-macos" hidden>Recommended</span>
               </div>
-              <p class="dl-desc">
-                Universal installer package (.pkg) including NoteBook.app, macOS LaunchDaemon Security Agent, and bundled universal Python, Node.js, Java, and C/C++ toolchains.
-              </p>
               <dl class="dl-meta">
                 <div><dt>Package</dt><dd class="mono" id="mac-filename">NoteBook-1.1.1-macos-universal.pkg</dd></div>
-                <div><dt>Size</dt><dd id="mac-size">641.4 MB</dd></div>
+                <div><dt>Size</dt><dd id="mac-size">641.6 MB</dd></div>
                 <div><dt>SHA-256</dt><dd class="mono hash-cell" id="mac-sha256" title="Check SHA256SUMS.txt">Fetching checksum…</dd></div>
               </dl>
               <a class="btn btn-primary" id="btn-dl-macos" href="https://github.com/e-c-centric/doxa-products/releases/latest/download/NoteBook-1.1.1-macos-universal.pkg">
-                Download for macOS (.pkg)
+                Download for macOS
               </a>
             </div>
-          </div>
-
-          <div class="feature-strip">
-            <div><strong>5 Bundled Runtimes</strong><span>Python, Node.js, Java 21, C, C++ out of the box</span></div>
-            <div><strong>Tamper-Evident Sync</strong><span>Local cryptographic snapshots with automatic retry</span></div>
-            <div><strong>Single Installer</strong><span>No separate compiler or runtime setup needed</span></div>
           </div>
         </article>
       </div>
@@ -123,32 +100,32 @@
     <section id="install-guide" class="guide-section">
       <div class="container">
         <div class="section-head">
-          <h2>Installation &amp; Verification</h2>
+          <h2>Install</h2>
           <div class="tabs" role="tablist" aria-label="Platform install steps">
             <button type="button" class="tab active" role="tab" aria-selected="true" data-tab="windows">Windows</button>
             <button type="button" class="tab" role="tab" aria-selected="false" data-tab="macos">macOS</button>
-            <button type="button" class="tab" role="tab" aria-selected="false" data-tab="verify">Verify SHA-256</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-tab="verify">SHA-256</button>
           </div>
         </div>
 
         <div class="tab-panel active" data-panel="windows">
           <ol class="steps">
-            <li>Download <code class="mono" id="guide-win-file">NoteBook-1.1.1-win-x64.exe</code> above and double-click to launch Setup.</li>
-            <li>If Windows SmartScreen appears, click <strong>More info</strong> → <strong>Run anyway</strong>, then approve Administrator elevation (UAC) so the Windows Security Agent installs.</li>
-            <li>Open <strong>NoteBook</strong> from your Desktop or Start Menu, enter your Student ID, Assessment Code, and Course Code, and verify the pre-flight checks pass.</li>
+            <li>Run <code class="mono" id="guide-win-file">NoteBook-1.1.1-win-x64.exe</code>.</li>
+            <li>If SmartScreen appears, click <strong>More info</strong> → <strong>Run anyway</strong>, then approve the Administrator prompt.</li>
+            <li>Open <strong>NoteBook</strong> and sign in with your Student ID, Name, and Assessment Code.</li>
           </ol>
         </div>
 
         <div class="tab-panel" data-panel="macos">
           <ol class="steps">
-            <li>Download <code class="mono" id="guide-mac-file">NoteBook-1.1.1-macos-universal.pkg</code> and open it from your Downloads folder.</li>
-            <li>If macOS Gatekeeper blocks the unsigned package, open <strong>System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> (or right-click the <code>.pkg</code> → <strong>Open</strong>).</li>
-            <li>Follow the installer prompts and enter your Mac password so both <code>/Applications/NoteBook.app</code> and the Security Agent LaunchDaemon are installed.</li>
+            <li>Open <code class="mono" id="guide-mac-file">NoteBook-1.1.1-macos-universal.pkg</code>.</li>
+            <li>If macOS blocks it, open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+            <li>Complete the installer, then open <strong>NoteBook</strong> from Applications.</li>
           </ol>
         </div>
 
         <div class="tab-panel" data-panel="verify">
-          <p class="verify-intro">Compare the local file hash against <a href="https://github.com/e-c-centric/doxa-products/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a> before distributing offline:</p>
+          <p class="verify-intro">Compare your download against <a href="https://github.com/e-c-centric/doxa-products/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>:</p>
           <div class="code-stack">
             <div>
               <span class="code-label">Windows (PowerShell)</span>
@@ -162,39 +139,12 @@
         </div>
       </div>
     </section>
-
-    <section id="catalog" class="catalog-section">
-      <div class="container">
-        <div class="section-head">
-          <h2>More from DOXA Research</h2>
-          <p class="section-sub">Upcoming desktop and engineering utilities will be published here.</p>
-        </div>
-        <div class="catalog-grid">
-          <div class="catalog-card">
-            <span class="status-pill live">Live</span>
-            <h3>NoteBook Desktop</h3>
-            <p>Proctored coding &amp; mixed-format exam environment for Windows and macOS.</p>
-          </div>
-          <div class="catalog-card">
-            <span class="status-pill live">Web</span>
-            <h3>NoteBook Faculty Portal</h3>
-            <p>Author assessments, manage course rosters, run SpeedGrader, and export Canvas CSVs.</p>
-            <a href="https://notebook.doxaresearch.org" target="_blank" rel="noopener noreferrer">Open Portal →</a>
-          </div>
-          <div class="catalog-card muted">
-            <span class="status-pill">Catalog Ready</span>
-            <h3>Future DOXA Products</h3>
-            <p>Designed to host additional desktop tools and release tracks as DOXA Research expands.</p>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
       <span>&copy; 2026 DOXA Research LBG</span>
-      <span>Served via Vercel &amp; GitHub Releases · <code>products.doxaresearch.org</code></span>
+      <span><code>products.doxaresearch.org</code></span>
     </div>
   </footer>
 
