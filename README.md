@@ -1,15 +1,6 @@
-# DOXA Research Products (`products.doxaresearch.org`)
+# DOXA Research Products
 
-Public distribution repository and Vercel landing page for **DOXA Research LBG** software releases, including **NoteBook** for Windows and macOS.
+Official software releases and verified installers from **DOXA Research LBG**.
 
-## Architecture
-- **Installers & Checksums:** Hosted as public assets on [GitHub Releases](https://github.com/e-c-centric/doxa-products/releases) (`NoteBook-*-win-x64.exe`, `NoteBook-*-macos-universal.pkg`, `SHA256SUMS.txt`).
-- **Landing Page:** Zero-dependency static site (`index.html`, `styles.css`, `app.js`) deployed on Vercel. Automatically detects the visitor's OS and pulls the latest release metadata and checksums from GitHub Releases.
-- **Cloud Independence:** Installers and download pages stay online permanently even when ephemeral backend VMs are torn down between semesters.
-
-## Connecting Vercel & Custom Domain (`products.doxaresearch.org`)
-1. Import `e-c-centric/doxa-products` in Vercel (**Framework Preset:** `Other`, **Root Directory:** `./`, no build step needed).
-2. In your Vercel project → **Settings → Domains**, add `products.doxaresearch.org`.
-3. In your DNS provider for `doxaresearch.org`, add a `CNAME` record:
-   - **Name / Host:** `products`
-   - **Target / Value:** `cname.vercel-dns.com`
+- **Downloads Portal:** [products.doxaresearch.org](https://products.doxaresearch.org)
+- **Releases & Checksums:** [GitHub Releases](https://github.com/e-c-centric/doxa-products/releases)
