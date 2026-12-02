@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Rear folio board (Lifted Deep Violet for crisp dark-mode contrast) -->
+  <path d="M 218 112 L 690 112 L 846 268 L 846 892 C 846 914 828 932 806 932 L 218 932 C 196 932 178 914 178 892 L 178 152 C 178 130 196 112 218 112 Z" fill="#5B21B6"/>
+  <!-- Stepped layered-page block peeking cleanly beneath the front cover -->
+  <path d="M 296 836 L 834 836 L 834 888 C 834 897 827 904 818 904 L 296 904 Z" fill="#EDE9FE"/>
+  <!-- Subtle page-sheet hairline inside layered edge -->
+  <rect x="306" y="876" width="518" height="6" rx="3" fill="#C4B5FD"/>
+  <!-- Spine binding strip (Lifted Imperial Purple) -->
+  <path d="M 218 112 L 296 112 L 296 932 L 218 932 C 196 932 178 914 178 892 L 178 152 C 178 130 196 112 218 112 Z" fill="#5422A8"/>
+  <!-- Subtle inner spine bevel highlight for dark-background separation -->
+  <path d="M 218 112 L 236 112 L 236 128 L 194 156 L 194 888 L 236 916 L 236 932 L 218 932 C 196 932 178 914 178 892 L 178 152 C 178 130 196 112 218 112 Z" fill="#8B5CF6" fill-opacity="0.32"/>
+  <!-- Elevated front folio cover (Signature Royal Purple, ending cleanly at y=852) -->
+  <path d="M 296 112 L 690 112 L 846 268 L 846 828 C 846 841 835 852 822 852 L 296 852 Z" fill="#7332E0"/>
+  <!-- Crisp top-left and spine-seam highlight edge -->
+  <path d="M 296 112 L 690 112 L 690 130 L 314 130 L 314 852 L 296 852 Z" fill="#A78BFA" fill-opacity="0.58"/>
+  <!-- Folded corner facet (Soft Lavender) -->
+  <polygon points="690,112 846,268 690,268" fill="#C4B5FD"/>
+  <!-- Fold crease shadow -->
+  <polygon points="690,268 846,268 846,296 690,268" fill="#4C1D95" fill-opacity="0.38"/>
+  <!-- Structured content bars -->
+  <rect x="378" y="362" width="350" height="46" rx="12" fill="#F5F3FF"/>
+  <rect x="378" y="464" width="276" height="46" rx="12" fill="#DDD6FE"/>
+  <rect x="378" y="566" width="196" height="46" rx="12" fill="#C4B5FD"/>
+  <!-- Muted Antique Gold Bookmark Ribbon -->
+  <polygon points="534,112 630,112 630,304 582,258 534,304" fill="#D4A843"/>
+  <polygon points="534,112 582,112 582,258 534,304" fill="#E5C158" fill-opacity="0.45"/>
+</svg>
