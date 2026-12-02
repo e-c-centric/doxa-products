@@ -47,12 +47,12 @@
   if (detected === 'windows') {
     document.getElementById('card-windows')?.classList.add('featured');
     document.getElementById('rec-windows')?.removeAttribute('hidden');
-    if (calloutLabel) calloutLabel.textContent = 'Detected Windows — we highlighted the Windows 64-bit (.exe) installer below.';
+    if (calloutLabel) calloutLabel.textContent = 'Windows detected.';
     activateTab('windows');
   } else if (detected === 'macos') {
     document.getElementById('card-macos')?.classList.add('featured');
     document.getElementById('rec-macos')?.removeAttribute('hidden');
-    if (calloutLabel) calloutLabel.textContent = 'Detected macOS — we highlighted the Universal (.pkg) installer below.';
+    if (calloutLabel) calloutLabel.textContent = 'macOS detected.';
     activateTab('macos');
   }
 
